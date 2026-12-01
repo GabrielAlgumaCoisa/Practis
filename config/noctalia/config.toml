@@ -18,7 +18,7 @@ show_on_workspace_switch = false
 
 thickness = 36
 margin_edge = 0
-margin_ends = 400
+margin_ends = 450
 scale = 2
 background_opacity = 0.01
 
