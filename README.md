@@ -2,12 +2,12 @@
 
 wayland workspace focused on intentional design
 
-# Philosofy
+# Philosophy
 
     - performance is the priority
-    - empity space is not wastted space
-    - animations have a purpose, allways
-    - every graphical tool should have a terminal altternative
+    - empty space is not wasted space
+    - animations have a purpose, always
+    - every graphical tool should have a terminal alternative
     - the repository os the only source this dotfiles have
 
 # Links
